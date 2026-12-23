@@ -146,14 +146,14 @@ At Horti Club I release store changes as versioned themes (draft, preview, publi
 
 ## More web and mobile projects
 
-### Delícias à Mesa, recipe platform ([repo](https://github.com/Junaid7200/DelightsAtTheTable-Recipes-Discovery-App-Next-Prismic-Jest-Cypress-Tailwind))
+### Delícias à Mesa, recipe platform ([live](https://del-cias-mesa-recipes-discovery-app.vercel.app), [repo](https://github.com/Junaid7200/DelightsAtTheTable-Recipes-Discovery-App-Next-Prismic-Jest-Cypress-Tailwind))
 
 `Next.js` `TypeScript` `Tailwind CSS` `Prismic` `Jest` `Cypress`
 
 - Built during the TechloSet full-stack bootcamp; scored **98/100 on Lighthouse**, 100/100 on SEO and 0 Cumulative Layout Shift under mentor review
-- Server Components, static content in Prismic (Slice Machine), recipe data from 4 API endpoints, tested with Jest and Cypress
+- Server Components, static content in Prismic (Slice Machine), and a local 150-recipe database with its own API after the paid Spoonacular plan ended, tested with Jest and Cypress
 
-### FolkLane, fashion aggregator ([repo](https://github.com/Junaid7200/FolkLane))
+### FolkLane, fashion aggregator ([live](https://folklane.netlify.app), [repo](https://github.com/Junaid7200/FolkLane))
 
 `TanStack Start` `TypeScript` `Tailwind CSS` `SQLite`
 
