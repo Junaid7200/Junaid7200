@@ -13,9 +13,9 @@ Based in Faisalabad, Pakistan. Open to remote roles and freelance work.
 
 | | |
 |---|---|
-| **PKR 10.2M** (about USD 36K) | in orders through the Horti Club Shopify store in its first 3 months, after I led its move off WooCommerce |
-| **455 orders** from 57,700 visits | on the Horti Club Nurseries store I built (since Sep 2026) |
-| **1 API, 4 web apps, 3 mobile apps** | in Nursery Panda, the plant marketplace I lead, with a shared design system published on npm |
+| **PKR 10.2M** (about USD 36K) | in orders through the Horti Club Shop Shopify store in its first 3 months, after I led its move off WooCommerce |
+| **455 orders** from 57,700 visits | on the Horti Club Nurseries store in its first 3 months of launch (since Sep 2026) |
+| **1 backend, 4 web apps, 3 mobile apps** | in Nursery Panda, the plant marketplace I lead, with a shared design system published on npm |
 | **99.6 average mobile PageSpeed** | across 286 runs on the 383-page Quran Academy site |
 | **100 mobile PageSpeed** | on horticlub.com.pk after rebuilding it from WordPress in Next.js |
 | **6 Shopify stores** | built end to end, for my employer and for clients |
