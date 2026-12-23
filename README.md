@@ -69,11 +69,11 @@ Based in Faisalabad, Pakistan. Open to remote roles and freelance work.
 
 ### Quran Academy website ([khuddam-ul-quran.com](https://khuddam-ul-quran.com))
 
-`Next.js` `TypeScript` `Cloudflare Workers` `GitHub Pages` `GitHub Actions` `Google Apps Script`
+`Next.js` `Astro` `TypeScript` `Cloudflare Workers` `GitHub Pages` `GitHub Actions` `Google Apps Script`
 
 Volunteer work for the Quran Academy of Anjuman Khuddam-ul-Quran, Faisalabad (Sep 2026 to now).
 
-- Replaced the Academy's WordPress site with a 383-page static Next.js site, including all 114 surahs and a word-by-word Quran grammar tool covering 77,429 words
+- Replaced the Academy's WordPress site with a 383-page static site built from Next.js code, including all 114 surahs and a word-by-word Quran grammar tool covering 77,429 words
 - Averaged 99.6 mobile PageSpeed over 286 runs, with 100 for accessibility, best practices and SEO on every page
 - Built course registration forms with Cloudflare Turnstile and rate limiting that feed the admissions team's Google Sheet
 - GitHub Actions build, test and deploy every push
@@ -140,7 +140,7 @@ Six stores built end to end, from custom Liquid theme to launch.
 | **[Sefra Fragrances](https://sefrafragrances.com)** | Perfume store in 2 days with a shoppable video wall, light and dark modes and stacked offers | **100** accessibility and SEO |
 | **[CCTV Center](https://cctvcenterofficial.com)** | Security products store in 5 days: 39 products, 55 variants, 9 smart collections, 24 pages and a build-your-system compatibility tool | Launched in 5 days |
 
-At Horti Club I release store changes as versioned themes (draft, preview, publish) and use conversion funnels to decide each release. I also built a Shopify discount app with an extension.
+At Horti Club I release store changes as versioned themes (draft, preview, publish) and use conversion funnels to decide each release. I also built a custom Shopify app with three Shopify Functions that sets delivery rates and options by city and blocks checkout for addresses outside the delivery area.
 
 ---
 
@@ -162,9 +162,10 @@ At Horti Club I release store changes as versioned themes (draft, preview, publi
 
 ### Quiver, notes and flashcards ([repo](https://github.com/Junaid7200/Quiver))
 
-`Next.js` `Supabase` `Grok API` `TinyMCE`
+`Next.js` `Supabase` `Groq (Llama 3)` `TinyMCE` `Twilio`
 
-- Notes app with Supabase auth and real-time sync that generates flashcards from your notes with the Grok API
+- Notes app that turns your notes into flashcards and summaries with an LLM on Groq
+- Full Supabase auth (email, Google and GitHub sign-in, password reset), rich-text notes, and a Pomodoro timer with WhatsApp alerts through Twilio
 
 ### Campus Grid, academic resource sharing ([repo](https://github.com/Junaid7200/CampusGrid-Flutter-Firebase-goRouter))
 
@@ -173,15 +174,27 @@ At Horti Club I release store changes as versioned themes (draft, preview, publi
 - Google sign-in, uploads, saves, likes and downloads, with search by degree, department and subject
 - Atomic counters in Firestore to prevent race conditions on likes and downloads
 
-### ConnectHub ([repo](https://github.com/Junaid7200/ConnectHub))
+### ConnectHub, social app ([repo](https://github.com/Junaid7200/ConnectHub))
 
 `React Native` `Expo Router` `Supabase` `Redux`
 
+- A Twitter-style mobile app: timeline, replies, likes, retweets, bookmarks, compose and profile editing on Supabase
+
 ### Vanlife ([repo](https://github.com/Junaid7200/vanlife-scrimba))
 
-`React` `React Router 6` `Tailwind CSS` `MirageJS`
+`React` `React Router 7` `Tailwind CSS` `MirageJS`
 
 - Van rental frontend with nested routes, loaders and a mocked API
+
+### Portfolio site ([repo](https://github.com/Junaid7200/junaid-s-digital-showcase))
+
+`TanStack Start` `Tailwind CSS 4` `shadcn/ui` `Framer Motion` `Cloudflare Workers`
+
+### Pharmacy app, DevOps project ([repo](https://github.com/Junaid7200/Pharmacy-App))
+
+`Django` `React` `PostgreSQL` `Docker Compose` `Kubernetes` `Nginx`
+
+- A pharmacy app shipped as containers: Docker Compose locally, and Kubernetes with replicated backend and frontend Deployments, Postgres with a persistent volume and an Nginx LoadBalancer
 
 ### Shipment API ([repo](https://github.com/Junaid7200/FastAPI-Packt))
 
